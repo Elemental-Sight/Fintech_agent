@@ -1,0 +1,31 @@
+### Health
+GET http://127.0.0.1:8000/health
+
+### Chat — full pipeline
+POST http://127.0.0.1:8000/v1/chat
+Content-Type: application/json
+
+{
+  "message": "Phân tích VCB: RSI 14 và SMA 20 trong 3 tháng qua, kèm sentiment tin tức.",
+  "session_id": null
+}
+
+### Router plan debug
+POST http://127.0.0.1:8000/v1/query/plan
+Content-Type: application/json
+
+{
+  "message": "Compare SMA 20 and SMA 50 for HPG last 6 months"
+}
+
+### OHLCV sample (bounded rows)
+GET http://127.0.0.1:8000/v1/market/VCB/ohlcv?last_months=3&sample=40
+
+### Indicators
+GET http://127.0.0.1:8000/v1/market/FPT/indicators?last_months=6&sma=20&sma=50&rsi=14&macd=true
+
+### News + sentiment
+GET http://127.0.0.1:8000/v1/news/MWG
+
+### Reports stub / PDF if REPORT_PDF_URL set
+GET http://127.0.0.1:8000/v1/reports/VHM

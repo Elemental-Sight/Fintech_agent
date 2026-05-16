@@ -1,0 +1,23 @@
+# Biến môi trường & API Keys (Sống còn)
+.env
+backend/.env
+
+# Môi trường ảo Python
+.venv/
+venv/
+env/
+
+# File rác do Python tự sinh ra
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# File log hoặc cache
+*.log
+.pytest_cache/
+.mypy_cache/
+
+# Thư mục chứa database cục bộ
+pgdata/
+redisdata/
